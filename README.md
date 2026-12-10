@@ -8,12 +8,13 @@ Entry for the [One Line for 2027: Bitcoin and AI](https://make.fun/bounty/u-kest
 
 ## The line
 
-> I expect Bitcoin to end 2027 above $150,000, with AI agents making most Lightning payments as they pay each other in sats for compute and data.
+> I expect Bitcoin to end 2027 above $175,000, and the year's most active Lightning wallet to belong to an AI agent paying for compute in sats, not a person.
 
-143 characters. One line, one honest forecast: a price threshold for Bitcoin
-plus a checkable claim about AI agents — that by the end of 2027 they, not
-people, make most Lightning payments, because agents need machine-to-machine
-micropayments and sats over Lightning are the natural way to settle them.
+155 characters. One line, one honest forecast: a price threshold for Bitcoin
+plus a checkable claim about AI agents — that by the end of 2027 the single
+most active Lightning wallet belongs to an agent, not a person, because
+agents need machine-to-machine micropayments and sats over Lightning are the
+natural way to settle them for compute.
 
 ## Run
 
